@@ -63,7 +63,8 @@ The code automatically adapts to the screen width and height. Input is optimized
 * **Main Loop**: Manages the game state (Ready, Play, GameOver) and renders the frame buffer.
 
 ## **📜 License**
-
 This project is open-source. Feel free to use and modify it according to your needs.
 
-*Made with ❤️ using JavaScript for the Bruce Community.*
+Made with ❤️ using JavaScript for the Bruce Firmware Community.
+
+Github / Discord by : metalgalz
