@@ -69,4 +69,4 @@ Made with ❤️ using JavaScript for the Bruce Firmware Community.
 
 Github / Discord by : metalgalz
 
-![alt text](https://github.com/metalgalz/Fishing-Legend-Games-Bruce-Firmware-For-Lilygo-T-Embed/blob/main/Pictures/LILYGO%20T-Deck.png?raw=true)
+![alt text](https://github.com/metalgalz/Flappy-Bird-Games-Bruce-Firmware/blob/main/LILYGO%20T%20EMBED.jpeg?raw=true)
